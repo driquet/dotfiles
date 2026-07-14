@@ -2,7 +2,7 @@
 # Appearance
 # ===========================
 
-theme = Catppuccin Frappe
+theme = Dracula
 
 font-family = JetBrains Mono Nerd Font
 font-size = 15
