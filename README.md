@@ -1,2 +1,6 @@
-# dotfiles
-My dotfiles
+# My dotfiles
+
+### Install with stow:
+```bash
+stow .
+```

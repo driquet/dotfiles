@@ -1,0 +1,56 @@
+# ===========================
+# Appearance
+# ===========================
+
+theme = Catppuccin Frappe
+
+font-family = JetBrains Mono Nerd Font
+font-size = 15
+
+window-padding-x = 10
+window-padding-y = 10
+
+cursor-style = block
+cursor-style-blink = false
+
+background-opacity = 1.0
+
+selection-invert-fg-bg = true
+
+scrollback-limit = 100000
+
+# ===========================
+# Shell Integration
+# ===========================
+
+shell-integration = detect
+
+# ===========================
+# Clipboard
+# ===========================
+
+copy-on-select = clipboard
+clipboard-read = allow
+clipboard-paste-protection = true
+
+# ===========================
+# Mouse
+# ===========================
+
+mouse-hide-while-typing = true
+
+# ===========================
+# Window
+# ===========================
+
+window-decoration = false
+window-save-state = always
+window-theme = system
+
+# ===========================
+# Quality of Life
+# ===========================
+
+confirm-close-surface = false
+
+keybind = ctrl+shift+r=reload_config
