@@ -1,0 +1,93 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+
+  "logo": {
+    "type": "builtin",
+    "source": "macos",
+    "padding": {
+      "top": 0,
+      "left": 0,
+      "right": 2
+    },
+    "color": {
+      "1": "#c6d0f6",
+      "2": "#8caaee"
+    }
+  },
+
+  "display": {
+    "separator": ": ",
+    "color": {
+      "title": "#ca9ee6",
+      "keys": "#a5adce"
+    },
+    "key": {
+      "width": 10
+    }
+  },
+
+  "modules": [
+    "title",
+    "separator",
+    {
+      "type": "os",
+      "keyColor": "#8caaee"
+    },
+    {
+      "type": "host",
+      "keyColor": "#8caaee"
+    },
+    {
+      "type": "kernel",
+      "keyColor": "#8caaee"
+    },
+    {
+      "type": "uptime",
+      "keyColor": "#8caaee"
+    },
+    {
+      "type": "shell",
+      "keyColor": "#ca9ee6"
+    },
+    {
+      "type": "terminal",
+      "keyColor": "#ca9ee6"
+    },
+    {
+      "type": "cpu",
+      "keyColor": "#ef9f76"
+    },
+    {
+      "type": "gpu",
+      "keyColor": "#ef9f76"
+    },
+    {
+      "type": "memory",
+      "keyColor": "#a6d189",
+      "format": "{used} / {total} ({percentage})",
+      "percent": {
+        "type": 3,
+        "green": 50,
+        "yellow": 75
+      }
+    },
+    {
+      "type": "disk",
+      "key": "Disk",
+      "keyColor": "#e5c890",
+      "folders": "/System/Volumes/Data",
+      "format": "{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+      "type": "battery",
+      "key": "Battery",
+      "keyColor": "#f4b8e4"
+    },
+    {
+      "type": "localip",
+      "key": "Local IP",
+      "keyColor": "#99d1db",
+      "format": "{ipv4} ({ifname})"
+    }
+  ]
+}
