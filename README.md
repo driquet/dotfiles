@@ -5,7 +5,7 @@
 From the repo root:
 
 ```bash
-stow ghostty fastfetch zsh nvim aerospace borders
+stow ghostty fastfetch zsh nvim aerospace borders tmux
 ```
 
 This symlinks:
@@ -17,6 +17,7 @@ This symlinks:
 - `zsh/.zshrc` → `~/.zshrc`
 - `aerospace/.config/aerospace/` → `~/.config/aerospace/`
 - `borders/.config/borders/` → `~/.config/borders/`
+- `tmux/.config/tmux/` → `~/.config/tmux/`
 
 Optional: copy machine-specific overrides:
 
@@ -74,3 +75,32 @@ Key bindings (QWERTY key caps):
 | Launch Ghostty | `Alt + Enter` |
 
 With BÉPO layout active, `Alt` alone on some keys types symbols (e.g. `Alt + F` → `€`), so float uses `Cmd + Alt` as a workaround.
+
+### Tmux (Homebrew)
+
+Terminal multiplexer. Prefix is **Ctrl+Space** (not the default `Ctrl+b`). Window/session keys use the prefix so **Alt stays free for AeroSpace**.
+
+```bash
+brew install tmux fzf
+git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+stow tmux
+```
+
+Start tmux, then install plugins: **prefix + I** (that's `Ctrl+Space`, then `Shift+i`). Reload after editing config:
+
+```bash
+tmux source-file ~/.config/tmux/tmux.conf
+```
+
+Key bindings (prefix = `Ctrl+Space`):
+
+| Action | Binding |
+|--------|---------|
+| Send prefix | `Ctrl+Space` ×2 |
+| Reload config | `prefix + r` |
+| New window (cwd preserved) | `prefix + c` |
+| Split horizontal / vertical | `prefix + %` / `prefix + "` |
+| Window 1–5 | `prefix + 1…5` |
+| Previous / next window | `prefix + h` / `prefix + l` |
+| Fuzzy session switcher | `prefix + s` |
+| Install plugins | `prefix + I` |
