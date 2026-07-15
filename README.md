@@ -5,13 +5,14 @@
 From the repo root:
 
 ```bash
-stow ghostty fastfetch zsh
+stow ghostty fastfetch zsh nvim
 ```
 
 This symlinks:
 
 - `ghostty/.config/ghostty/` → `~/.config/ghostty/`
 - `fastfetch/.config/fastfetch/` → `~/.config/fastfetch/`
+- `nvim/.config/nvim/` → `~/.config/nvim/`
 - `zsh/.config/zsh/` → `~/.config/zsh/`
 - `zsh/.zshrc` → `~/.zshrc`
 
@@ -19,6 +20,12 @@ Optional: copy machine-specific overrides:
 
 ```bash
 cp zsh/.config/zsh/local.zsh.example ~/.config/zsh/local.zsh
+```
+
+### Neovim dependencies (Homebrew)
+
+```bash
+brew install neovim ripgrep fd
 ```
 
 ### Zsh dependencies (Homebrew)
