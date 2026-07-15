@@ -83,7 +83,3 @@ alt-q = 'layout accordion horizontal vertical' # BÉPO a (q key)
 # close (alt-w): skipped — use Cmd+Q instead
 alt-esc = ['reload-config', 'mode main']
 alt-enter = 'exec-and-forget open -na Ghostty'
-
-# Disable macOS hide (conflicts with tiling shortcuts)
-cmd-h = []
-cmd-alt-h = []
