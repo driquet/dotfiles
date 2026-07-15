@@ -1,0 +1,89 @@
+config-version = 2
+start-at-login = true
+
+after-startup-command = ['exec-and-forget ~/.config/borders/bordersrc']
+exec-on-workspace-change = ['exec-and-forget ~/.config/borders/bordersrc']
+
+enable-normalization-flatten-containers = true
+enable-normalization-opposite-orientation-for-nested-containers = true
+
+accordion-padding = 30
+default-root-container-layout = 'tiles'
+default-root-container-orientation = 'auto'
+
+on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
+automatically-unhide-macos-hidden-apps = false
+
+persistent-workspaces = ['1', '2', '3', '4', '5', '6', '7', '8', '9']
+
+[key-mapping]
+preset = 'qwerty'
+
+[gaps]
+inner.horizontal = 10
+inner.vertical = 10
+outer.top = 10
+outer.bottom = 10
+outer.left = 10
+outer.right = 10
+
+[mode.main.binding]
+# Workspaces
+alt-1 = 'workspace 1'
+alt-2 = 'workspace 2'
+alt-3 = 'workspace 3'
+alt-4 = 'workspace 4'
+alt-5 = 'workspace 5'
+alt-6 = 'workspace 6'
+alt-7 = 'workspace 7'
+alt-8 = 'workspace 8'
+alt-9 = 'workspace 9'
+
+alt-shift-1 = 'move-node-to-workspace 1 --focus-follows-window'
+alt-shift-2 = 'move-node-to-workspace 2 --focus-follows-window'
+alt-shift-3 = 'move-node-to-workspace 3 --focus-follows-window'
+alt-shift-4 = 'move-node-to-workspace 4 --focus-follows-window'
+alt-shift-5 = 'move-node-to-workspace 5 --focus-follows-window'
+alt-shift-6 = 'move-node-to-workspace 6 --focus-follows-window'
+alt-shift-7 = 'move-node-to-workspace 7 --focus-follows-window'
+alt-shift-8 = 'move-node-to-workspace 8 --focus-follows-window'
+alt-shift-9 = 'move-node-to-workspace 9 --focus-follows-window'
+
+alt-tab = 'workspace-back-and-forth'
+
+# Focus (QWERTY h/j/k/l finger positions + arrows)
+alt-h = 'focus left'
+alt-j = 'focus down'
+alt-k = 'focus up'
+alt-l = 'focus right'
+alt-left = 'focus left'
+alt-down = 'focus down'
+alt-up = 'focus up'
+alt-right = 'focus right'
+
+# Move window (letters; arrows used for join-with below)
+alt-shift-h = 'move left'
+alt-shift-j = 'move down'
+alt-shift-k = 'move up'
+alt-shift-l = 'move right'
+
+# Join-with neighbor (shift + arrows)
+alt-shift-left = 'join-with left'
+alt-shift-down = 'join-with down'
+alt-shift-up = 'join-with up'
+alt-shift-right = 'join-with right'
+
+# Layout (physical key positions — see README for BÉPO key caps)
+cmd-alt-f = 'layout floating tiling' # F cap (BÉPO types e; Alt alone → €)
+alt-t = 'layout tiles horizontal vertical' # QWERTY t position (not BÉPO t)
+alt-q = 'layout accordion horizontal vertical' # BÉPO a (q key)
+# fullscreen: skipped — Alt+Space types _ on BÉPO
+
+# Window / config
+# close (alt-w): skipped — use Cmd+Q instead
+alt-esc = ['reload-config', 'mode main']
+alt-enter = 'exec-and-forget open -na Ghostty'
+
+# Disable macOS hide (conflicts with tiling shortcuts)
+cmd-h = []
+cmd-alt-h = []

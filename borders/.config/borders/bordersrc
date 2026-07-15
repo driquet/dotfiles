@@ -1,0 +1,15 @@
+#!/bin/bash
+
+# JankyBorders — Dracula-themed active glow (matches Ghostty theme)
+
+options=(
+	style=round
+	width=3.5
+	hidpi=on
+	ax_focus=on
+	active_color="glow(0xffbd93f9)"
+	inactive_color=0x5544475a
+	background_color=0x10282a36
+)
+
+borders "${options[@]}"
